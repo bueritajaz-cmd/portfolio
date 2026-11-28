@@ -1,0 +1,176 @@
+{
+  "hero": {
+    "role": {
+      "part1": "",
+      "rosa": "Desarrolladora",
+      "connector": " Web &",
+      "part2": "Diseñadora ",
+      "verde": "UI/UX",
+      "part3": ""
+    },
+    "description": "Soy Jazmín, estudiante de Desarrollo Web interesada en crear sitios web e interfaces digitales. Disfruto combinar el desarrollo web y el diseño UI/UX para construir experiencias funcionales, responsivas y visualmente atractivas.",
+    "viewProjects": "Ver Proyectos",
+    "contactMe": "Contactame"
+  },
+  "contactModal": {
+    "closeModal": "Cerrar modal",
+    "title": "Contactame",
+    "titleAccent": "",
+    "subtitle": "Podés escribirme por cualquiera de estos medios:",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "whatsappMessage": "¡Hola! Estuve viendo tu portfolio y me gustaría ponerme en contacto con vos.",
+    "address": "Dirección",
+    "addressValue": "Zona Oeste, Buenos Aires, Argentina"
+  },
+  "navbar": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "changeTheme": "Cambiar tema",
+    "changeLanguage": "Cambiar a inglés"
+  },
+  "about": {
+    "profileAlt": "Foto Personal",
+    "p1": "Mi interés por el desarrollo web me llevó a explorar tanto el lado técnico como el creativo en la construcción de experiencias digitales. A través de distintos proyectos, tuve la oportunidad de trabajar con tecnologías como React, React Native, .NET, SQL y Node.js, además de herramientas como Figma y Trello.",
+    "p2": "Me interesa entender el problema real detrás de cada proyecto: quién lo va a usar, qué necesita lograr y qué es esencial para que funcione bien. Creo que las buenas experiencias digitales empiezan por comprender el propósito detrás de ellas.",
+    "p3": "Actualmente continúo con mis estudios y sigo ampliando mis habilidades, con un enfoque cada vez mayor en el desarrollo frontend y el diseño UI/UX.",
+    "downloadCv": "Descargar CV",
+    "cvWebEs": "Desarrolladora Web (ES)",
+    "cvWebEn": "Desarrolladora Web (EN)",
+    "cvDesignEs": "Diseñadora UI/UX (ES)",
+    "cvDesignEn": "Diseñadora UI/UX (EN)",
+    "stackTitle": "Stack Creativo & Tecnológico"
+  },
+  "services": {
+    "title": "Áreas de trabajo",
+    "items": [
+      {
+        "id": "",
+        "title": "Diseñadora UI / UX",
+        "descriptionParagraphs": [
+          "Entiendo el diseño de interfaces como la combinación entre estética, funcionalidad y experiencia de usuario. Me interesa crear interfaces digitales claras, intuitivas y visualmente coherentes, prestando atención a cómo se organizan los elementos y cómo interactúan las personas con ellos.",
+          "A través de herramientas como Figma, trabajo en la estructura visual de sitios web y aplicaciones, desde las primeras ideas y wireframes hasta el diseño de interfaces y prototipos. Mi objetivo es que cada elemento tenga un propósito y contribuya a una experiencia sencilla y agradable."
+        ],
+        "subServices": [
+          "Diseño de interfaces UI",
+          "Wireframes",
+          "Prototipado en Figma",
+          "Diseño responsive",
+          "Diseño de web y aplicaciones"
+        ]
+      },
+      {
+        "id": "",
+        "title": "Desarrolladora Web",
+        "descriptionParagraphs": [
+          "La mayoría del desarrollo web es el área en la que combino mis conocimientos técnicos con mi interés por el diseño. Me gusta transformar ideas e interfaces en sitios web funcionales, cuidando tanto su estructura como su presentación visual.",
+          "Trabajo con tecnologías como JavaScript, TypeScript y React, y también tengo experiencia en el desarrollo de proyectos con React Native, Expo, Node.js, Express y bases de datos SQL/MySQL. Me interesa integrar diseño y desarrollo para crear sitios y aplicaciones funcionales, con una estructura clara, interfaces intuitivas y una buena adaptación a distintos dispositivos."
+        ],
+        "subServices": [
+          "Desarrollo de sitios web",
+          "Desarrollo frontend con React, JavaScript y TypeScript",
+          "Desarrollo backend con Node.js y Express",
+          "Gestión de bases de datos SQL / MySQL / MongoDB"
+        ]
+      },
+      {
+        "id": "",
+        "title": "Diseño web Visual",
+        "descriptionParagraphs": [
+          "El aspecto visual de un sitio web es una parte fundamental de cómo una marca se presenta en el entorno digital. Me interesa trabajar con la composición, la tipografía, los colores y la organización de los elementos para crear interfaces coherentes y atractivas. Busco que el diseño acompañe la identidad de cada proyecto y que, además de verse bien, sea funcional y fácil de navegar."
+        ],
+        "subServices": [
+          "Composición visual",
+          "Tipografía y color",
+          "Estilos de interfaz",
+          "Organización de componentes"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects & Creations",
+    "viewProject": "Ver proyecto",
+    "githubAriaLabel": "Ver código de {{title}} en GitHub",
+    "rolePrefix": "Mi ",
+    "roleAccent": "rol",
+    "roleSuffix": " dentro del proyecto:",
+    "items": [
+      {
+        "id": "ecogreen",
+        "title": "EcoGreen",
+        "subtitle": "Aplicación móvil",
+        "descriptionSegments": [
+          { "text": "Aplicación móvil", "highlight": true },
+          { "text": " de cuidado de plantas que busca fomentar " },
+          { "text": "hábitos", "highlight": true },
+          { "text": " sostenibles mediante recordatorios " },
+          { "text": "personalizados", "highlight": true },
+          { "text": ", " },
+          { "text": "seguimiento", "highlight": true },
+          { "text": " de plantas, recursos " },
+          { "text": "educativos", "highlight": true },
+          { "text": " y experiencias de " },
+          { "text": "gamificación", "highlight": true },
+          { "text": ". Una solución digital que combina tecnología y " },
+          { "text": "diseño funcional", "highlight": true },
+          { "text": " para hacer del cuidado de las plantas una actividad más sencilla, organizada y " },
+          { "text": "motivadora", "highlight": true },
+          { "text": "." }
+        ],
+        "roles": [
+          { "role": "Frontend", "focus": "Estructura de componentes" },
+          { "role": "UI/UX", "focus": "Diseño centrado en el usuario" },
+          { "role": "Coordinadora de Proyecto", "focus": "Trabajo en equipo y organización" }
+        ]
+      }
+    ]
+  },
+  "projectDetail": {
+    "breadcrumbAriaLabel": "Ruta de navegación",
+    "back": "Volver",
+    "projects": "Proyectos",
+    "previewAlt": "Vista previa de {{title}}",
+    "problemTitle": "¿Qué problema venimos a resolver?",
+    "solutionTitle": "¿Cómo lo solucionamos?",
+    "featuresTitle": "Funcionalidades clave",
+    "github": "Github",
+    "website": "Sitio Web",
+    "technologiesTitle": "Tecnologías utilizadas",
+    "items": [
+      {
+        "id": "ecogreen",
+        "titlePrefix": "Eco",
+        "titleHighlight": "Green",
+        "title": "EcoGreen",
+        "subtitle": "Aplicación móvil",
+        "problemWords": [
+          { "text": "Muchas personas quieren cuidar sus plantas, pero suelen olvidar riegos o cuidados puntuales por falta de tiempo o de una guía clara y accesible.", "highlight": false },
+          { "text": "Sin recordatorios adaptados ni información simple", "highlight": true },
+          { "text": ", mantener el hábito se vuelve difícil." }
+        ],
+        "solutionWords": [
+          { "text": "Creamos una aplicación móvil que centraliza", "highlight": false },
+          { "text": " recordatorios personalizados, fichas de cuidado y seguimiento", "highlight": true },
+          { "text": " para acompañar el proceso día a día de forma visual y motivadora." }
+        ],
+        "features": [
+          {
+            "label": "Recordatorios inteligentes",
+            "description": "Avisos configurables según el tipo de planta y su frecuencia de cuidado."
+          },
+          {
+            "label": "Seguimiento de plantas",
+            "description": "Registro del estado y progreso de cada planta en un solo lugar."
+          },
+          {
+            "label": "Contenido educativo y gamificación",
+            "description": "Guías prácticas y dinámicas que incentivan la constancia."
+          }
+        ]
+      }
+    ]
+  }
+}

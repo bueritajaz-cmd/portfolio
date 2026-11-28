@@ -1,0 +1,176 @@
+{
+  "hero": {
+    "role": {
+      "part1": "Web ",
+      "rosa": "Developer",
+      "connector": " &",
+      "part2": "",
+      "verde": "UI/UX",
+      "part3": " Designer"
+    },
+    "description": "I’m Jazmín, a Web Development student interested in creating websites and digital interfaces. I enjoy combining web development and UI/UX design to build functional, responsive and visually engaging experiences.",
+    "viewProjects": "View Projects",
+    "contactMe": "Contact me"
+  },
+  "contactModal": {
+    "closeModal": "Close modal",
+    "title": "Contact ",
+    "titleAccent": "Me",
+    "subtitle": "Feel free to reach out through any of these channels:",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "whatsappMessage": "Hi! I was checking out your portfolio and would like to get in touch with you.",
+    "address": "Address",
+    "addressValue": "Zona Oeste, Buenos Aires, Argentina"
+  },
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "changeTheme": "Toggle theme",
+    "changeLanguage": "Switch to Spanish"
+  },
+  "about": {
+    "profileAlt": "Personal Photo",
+    "p1": "My interest in web development has led me to explore both the technical and creative sides of building digital experiences. Through different projects, I’ve had the opportunity to work with technologies such as React, React Native, .NET, SQL and Node.js, as well as tools like Figma and Trello.",
+    "p2": "I’m interested in understanding the real problem behind a project: who will use it, what they need to accomplish, and what is essential to make it work well. I believe that good digital experiences start with understanding the purpose behind them.",
+    "p3": "I’m currently continuing my studies and expanding my skills, with a growing focus on frontend development and UI/UX design.",
+    "downloadCv": "Download CV",
+    "cvWebEs": "Web Developer (ES)",
+    "cvWebEn": "Web Developer (EN)",
+    "cvDesignEs": "UI/UX Designer (ES)",
+    "cvDesignEn": "UI/UX Designer (EN)",
+    "stackTitle": "Creative & Tech Stack"
+  },
+  "services": {
+    "title": "What can I do",
+    "items": [
+      {
+        "id": "",
+        "title": "UI / UX Designer",
+        "descriptionParagraphs": [
+          "I see interface design as the blend of aesthetics, functionality, and user experience. I’m interested in creating clear, intuitive, and visually cohesive digital interfaces, paying close attention to how elements are organized and how people interact with them.",
+          "Using tools like Figma, I work on the visual structure of websites and applications, from initial ideas and wireframes to interface design and prototypes. My goal is for every element to have a clear purpose and contribute to a smooth, pleasant experience."
+        ],
+        "subServices": [
+          "UI interface design",
+          "Wireframes",
+          "Prototyping in Figma",
+          "Responsive design",
+          "Web & app design"
+        ]
+      },
+      {
+        "id": "",
+        "title": "Web Developer",
+        "descriptionParagraphs": [
+          "Web development is the area where I combine my technical knowledge with my interest in design. I enjoy turning ideas and interfaces into functional websites, caring for both their structure and visual presentation.",
+          "I work with technologies such as JavaScript, TypeScript, and React, and I also have experience building projects with React Native, Expo, Node.js, Express, and SQL/MySQL databases. I’m interested in integrating design and development to create functional sites and apps with clear structure, intuitive interfaces, and strong adaptability across devices."
+        ],
+        "subServices": [
+          "Website development",
+          "Frontend development with React, JavaScript & TypeScript",
+          "Backend development with Node.js & Express",
+          "Database management with SQL / MySQL / MongoDB"
+        ]
+      },
+      {
+        "id": "",
+        "title": "Visual Web Design",
+        "descriptionParagraphs": [
+          "The visual side of a website is a key part of how a brand presents itself digitally. I enjoy working with composition, typography, color, and element hierarchy to create cohesive, engaging interfaces that match each project’s identity while remaining functional and easy to navigate."
+        ],
+        "subServices": [
+          "Visual composition",
+          "Typography & color",
+          "Interface styles",
+          "Component organization"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects & Creations",
+    "viewProject": "View project",
+    "githubAriaLabel": "View {{title}} code on GitHub",
+    "rolePrefix": "My ",
+    "roleAccent": "role",
+    "roleSuffix": " in the project:",
+    "items": [
+      {
+        "id": "ecogreen",
+        "title": "EcoGreen",
+        "subtitle": "Mobile app",
+        "descriptionSegments": [
+          { "text": "Mobile app", "highlight": true },
+          { "text": " for plant care that encourages sustainable " },
+          { "text": "habits", "highlight": true },
+          { "text": " through " },
+          { "text": "personalized", "highlight": true },
+          { "text": " reminders, plant " },
+          { "text": "tracking", "highlight": true },
+          { "text": ", " },
+          { "text": "educational", "highlight": true },
+          { "text": " resources, and " },
+          { "text": "gamification", "highlight": true },
+          { "text": " experiences. A digital solution combining technology and " },
+          { "text": "functional design", "highlight": true },
+          { "text": " to make plant care simpler, more organized, and " },
+          { "text": "motivating", "highlight": true },
+          { "text": "." }
+        ],
+        "roles": [
+          { "role": "Frontend", "focus": "Component Architecture" },
+          { "role": "UI/UX", "focus": "User-centered Design" },
+          { "role": "Project Coordinator", "focus": "Teamwork & Organization" }
+        ]
+      }
+    ]
+  },
+  "projectDetail": {
+    "breadcrumbAriaLabel": "Breadcrumb",
+    "back": "Back",
+    "projects": "Projects",
+    "previewAlt": "Preview of {{title}}",
+    "problemTitle": "What problem are we solving?",
+    "solutionTitle": "How do we solve it?",
+    "featuresTitle": "Key Features",
+    "github": "Github",
+    "website": "Website",
+    "technologiesTitle": "Technologies used",
+    "items": [
+      {
+        "id": "ecogreen",
+        "titlePrefix": "Eco",
+        "titleHighlight": "Green",
+        "title": "EcoGreen",
+        "subtitle": "Mobile app",
+        "problemWords": [
+          { "text": "Many people want to take care of their plants, yet often miss waterings or specific care tasks due to busy schedules or a lack of clear, accessible guidance.", "highlight": false },
+          { "text": "Without tailored reminders or simple information", "highlight": true },
+          { "text": ", building a consistent habit becomes difficult." }
+        ],
+        "solutionWords": [
+          { "text": "We built a mobile app that brings together", "highlight": false },
+          { "text": " personalized reminders, care guides, and tracking", "highlight": true },
+          { "text": " to support day-to-day care in a visual and motivating way." }
+        ],
+        "features": [
+          {
+            "label": "Smart reminders",
+            "description": "Customizable notifications based on each plant type and care schedule."
+          },
+          {
+            "label": "Plant tracking",
+            "description": "Log and monitor each plant's status and progress in one place."
+          },
+          {
+            "label": "Educational content & gamification",
+            "description": "Practical guides and engaging mechanics that encourage consistency."
+          }
+        ]
+      }
+    ]
+  }
+}

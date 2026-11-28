@@ -1,68 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
 :root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --font-title: "League Spartan", sans-serif;
+  --bg-color: #4A1F2B;        /* Fondo principal (página, hero, view projects, redes sociales) */
+  --btn-bg: #5C2835;          /* Fondo para botones destacados (contact me) */
+  --rosa-accent: #C58D99;     /* Rosa suave para resplandores y títulos */
+  --green-accent: #7A865F;    /* Verde para etiquetas de tecnologías */
+  --green-dark: #4F5D3A;      /* Verde para estados hover */
+  --txt-color: #F7F2EA;       /* Texto blanco marfil */
+  --cards-bg: #5C2835;        /* Fondo para tarjetas y navbar */
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  font-family: var(--font-title);
+  background-color: var(--bg-color);
+  color: var(--txt-color);
+  line-height: 1.6;
+}
+
+/* Contenedor principal */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tipografía global */
+h1, h2, h3 {
+  font-weight: 700;
+  margin-bottom: 1rem;
 }
 
 h1 {
-  font-size: 3.2em;
+  font-size: 4rem;
   line-height: 1.1;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+h2 {
+  font-size: 2.5rem;
+  color: var(--txt-colorv2);
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+a {
+  text-decoration: none;
+  color: var(--txt-color);
+  transition: color 0.3s ease;
+}
+
+/* Cabecera (Header / Nav) */
+header {
+  padding: 2rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.nav-links a:hover {
+  color: var(--txt-colorv2);
+}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  background-color: var(--btn-bg);
+  color: var(--txt-color);
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--green-dark);
+  transform: translateY(-3px);
+}
+
+/* Sección Hero */
+.hero {
+  padding: 8rem 0;
+  text-align: center;
+}
+
+.hero p {
+  color: var(--txt-colorv2);
+  font-size: 1.3rem;
+  max-width: 600px;
+  margin: 0 auto 2.5rem auto;
+}
+
+/* Clases de sombras para los títulos principales */
+.shadow-ui {
+  text-shadow: 0 0 10px var(--rosa-accent);
+}
+
+.shadow-dev {
+  text-shadow: 0 0 10px var(--green-accent);
+}
+
+/* Sección Portfolio */
+.portfolio {
+  padding: 4rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.card {
+  background-color: var(--cards-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  font-size: 1.8rem;
+}
+
+.card p {
+  color: var(--txt-colorv2);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 4rem;
+  border-top: 1px solid var(--rosa-accent);
+  color: var(--txt-colorv2);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.8rem;
   }
-  a:hover {
-    color: #747bff;
+  
+  h2 {
+    font-size: 2rem;
   }
-  button {
-    background-color: #f9f9f9;
+
+  header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero {
+    padding: 4rem 0;
   }
 }
