@@ -179,10 +179,6 @@ export const TechStack = () => {
     return () => observer.disconnect();
   }, []);
 
-  const midIndex = Math.ceil(techList.length / 2);
-  const firstRowItems = techList.slice(0, midIndex);
-  const secondRowItems = techList.slice(midIndex);
-
   const renderTechCard = (tech: (typeof techList)[number], idx: number) => {
     const isHtml = tech.key.toLowerCase().replace(/[^a-z0-9]/g, '') === 'html';
     const iconSrc = isLightTheme && isHtml ? htmlLightIcon : tech.src;
