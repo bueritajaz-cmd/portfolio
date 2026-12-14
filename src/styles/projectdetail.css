@@ -175,24 +175,45 @@
 
 .detail-preview-box {
   width: 100%;
-  height: 220px;
-  border-radius: 8px;
+  min-height: 0px;
   background-color: var(--bg-color);
-  border: 1px solid rgba(201, 143, 159, 0.14);
+  border: 1px solid rgba(201, 143, 159, 0.18);
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin-bottom: 20px;
   box-shadow: 0px 0px 6px 0px rgba(201, 143, 159, 0.1);
-  margin-bottom: 18px;
-  padding: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
 }
 
-.detail-preview-img {
+/* Imagen sin borde pero con sombra suave siguiendo la silueta */
+:root .project-detail-page .detail-preview-img,
+:root[data-theme="dark"] .project-detail-page .detail-preview-img,
+:root.dark-theme .project-detail-page .detail-preview-img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   display: block;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0px 6px 10px rgba(0, 0, 0, 0.45));
+}
+
+:root[data-theme="light"] .project-detail-page .detail-preview-img,
+:root.light-theme .project-detail-page .detail-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0px 6px 10px rgba(74, 31, 43, 0.35));
 }
 
 .project-detail-links {
@@ -394,4 +415,150 @@
     padding: 9px 17px;
     font-size: 1rem;
   }
+}
+
+/* =========================================
+   ProjectDetail - Solo sombra en bordó oscuro (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .detail-card,
+:root.light-theme .detail-card {
+  border: none;
+  box-shadow: 0 4px 14px rgba(74, 31, 43, 0.22);
+}
+
+:root[data-theme="light"] .detail-link-btn,
+:root.light-theme .detail-link-btn {
+  border: none;
+  box-shadow: 0 2px 8px rgba(74, 31, 43, 0.2);
+}
+
+:root[data-theme="light"] .detail-link-btn:hover,
+:root.light-theme .detail-link-btn:hover {
+  border: none;
+  box-shadow: 0 4px 12px rgba(74, 31, 43, 0.3);
+}
+
+:root[data-theme="light"] .detail-tech-pill,
+:root.light-theme .detail-tech-pill {
+  border: none;
+  box-shadow: 0 2px 6px rgba(74, 31, 43, 0.16);
+}
+
+/* =========================================
+   ProjectDetail - Botón/texto "Proyectos" en bordó medio (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .breadcrumb-muted,
+:root.light-theme .breadcrumb-muted {
+  color: #6B3040;
+  opacity: 1;
+  cursor: pointer;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+:root[data-theme="light"] .breadcrumb-muted:hover,
+:root.light-theme .breadcrumb-muted:hover {
+  color: #4A1F2B;
+  text-decoration: underline;
+}
+
+/* =========================================
+   ProjectDetail - Separador ">" al lado de Proyectos (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .breadcrumb-sep,
+:root.light-theme .breadcrumb-sep {
+  color: #6B3040;
+  opacity: 1;
+}
+
+/* =========================================
+   ProjectDetail - Quitar subrayado en Modo Claro
+   ========================================= */
+.project-breadcrumb a,
+.project-breadcrumb button,
+.breadcrumb-back,
+.breadcrumb-muted,
+.breadcrumb-sep {
+  text-decoration: none;
+}
+
+/* =========================================
+   ProjectDetail - "Volver" en verde oscuro (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .breadcrumb-back,
+:root.light-theme .breadcrumb-back {
+  color: #4F5D3A;
+  text-decoration: none;
+}
+
+:root[data-theme="light"] .breadcrumb-back:hover,
+:root.light-theme .breadcrumb-back:hover {
+  color: #4F5D3A;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+:root[data-theme="light"] .breadcrumb-muted,
+:root.light-theme .breadcrumb-muted,
+:root[data-theme="light"] .breadcrumb-muted:hover,
+:root.light-theme .breadcrumb-muted:hover,
+:root[data-theme="light"] .breadcrumb-sep,
+:root.light-theme .breadcrumb-sep {
+  text-decoration: none;
+}
+
+/* =========================================
+   ProjectDetail - "Green" en verde oscuro y línea en bordó medio (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .detail-title-green,
+:root.light-theme .detail-title-green {
+  color: #4F5D3A;
+}
+
+:root[data-theme="light"] .project-detail-underline,
+:root.light-theme .project-detail-underline {
+  background-color: #6B3040;
+}
+
+/* =========================================
+   ProjectDetail - Resaltados en verde oscuro y hover de tecnologías en bordó medio (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .detail-card .detail-green,
+:root.light-theme .detail-card .detail-green,
+:root[data-theme="light"] .detail-features-list .detail-green,
+:root.light-theme .detail-features-list .detail-green {
+  color: #4F5D3A;
+}
+
+:root[data-theme="light"] .detail-tech-pill:hover,
+:root.light-theme .detail-tech-pill:hover {
+  background-color: #6B3040;
+  color: #F7F2EA;
+  border-color: #6B3040;
+}
+
+/* =========================================
+   ProjectDetail - Ícono "</>" en verde oscuro con sombra (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .detail-tech-icon,
+:root.light-theme .detail-tech-icon {
+  color: #4F5D3A;
+  text-shadow: 0 2px 8px rgba(79, 93, 58, 0.35);
+}
+
+/* =========================================
+   ProjectDetail - Títulos y descripciones de la columna izquierda en bordó oscuro (Modo Claro)
+   ========================================= */
+:root[data-theme="light"] .project-detail-left .detail-card-title,
+:root.light-theme .project-detail-left .detail-card-title,
+:root[data-theme="light"] .project-detail-left .detail-card-text,
+:root.light-theme .project-detail-left .detail-card-text,
+:root[data-theme="light"] .project-detail-left .detail-features-list,
+:root.light-theme .project-detail-left .detail-features-list {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .detail-preview-box,
+:root.light-theme .detail-preview-box {
+  border: none;
+  box-shadow: 0 4px 14px rgba(74, 31, 43, 0.22);
 }

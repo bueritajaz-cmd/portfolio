@@ -12,6 +12,21 @@
   --cards-bg: #5C2835;        /* Fondo para tarjetas y navbar */
 }
 
+/* =========================================
+   Modo Claro (:root[data-theme="light"])
+   ========================================= */
+:root[data-theme="light"],
+:root.light-theme {
+  --bg-color: #C98F9F;        /* Fondo principal claro (rosa/malva) */
+  --btn-bg: #B57688;          /* Fondo para botones y bloques secundarios */
+  --rosa-accent: #4A1F2B;     /* Acento oscuro en lugar de rosa claro */
+  --green-accent: #6F7C54;    /* Verde ajustado para contraste en claro */
+  --green-dark: #4F5D3A;      /* Verde oscuro para hover */
+  --txt-color: #2B1118;       /* Texto oscuro legible sobre fondo claro */
+  --txt-colorv2: #4A1F2B;     /* Texto secundario / títulos */
+  --cards-bg: #D7A2B1;        /* Fondo de tarjetas en modo claro */
+}
+
 * {
   margin: 0;
   padding: 0;

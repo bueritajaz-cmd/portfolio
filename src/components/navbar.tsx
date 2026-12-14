@@ -9,9 +9,32 @@ interface NavbarProps {
 export default function Navbar({ onNavigate }: NavbarProps) {
   const [activeSection, setActiveSection] = useState('home');
   const [isClickScrolling, setIsClickScrolling] = useState(false);
+  const [isLightMode, setIsLightMode] = useState<boolean>(() => {
+    const saved = localStorage.getItem('portfolio-theme');
+    return saved === 'light';
+  });
   const { t, i18n } = useTranslation();
 
   const isSpanish = i18n.resolvedLanguage === 'es' || i18n.language?.startsWith('es');
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (isLightMode) {
+      root.setAttribute('data-theme', 'light');
+      root.classList.add('light-theme');
+      root.classList.remove('dark-theme');
+      localStorage.setItem('portfolio-theme', 'light');
+    } else {
+      root.setAttribute('data-theme', 'dark');
+      root.classList.add('dark-theme');
+      root.classList.remove('light-theme');
+      localStorage.setItem('portfolio-theme', 'dark');
+    }
+  }, [isLightMode]);
+
+  const toggleTheme = () => {
+    setIsLightMode((prev) => !prev);
+  };
 
   const toggleLanguage = () => {
     i18n.changeLanguage(isSpanish ? 'en' : 'es');
@@ -49,7 +72,7 @@ export default function Navbar({ onNavigate }: NavbarProps) {
 
     setTimeout(() => {
       setIsClickScrolling(false);
-    }, 800);
+    }, 850);
   };
 
   useEffect(() => {
@@ -79,7 +102,36 @@ export default function Navbar({ onNavigate }: NavbarProps) {
 
   return (
     <nav className="navbar">
-      {/* Menú a la derecha */}
+      <button
+        type="button"
+        className="theme-toggle-btn"
+        onClick={toggleTheme}
+        aria-label={t('navbar.changeTheme', { defaultValue: 'Toggle theme' })}
+        title={t('navbar.changeTheme', { defaultValue: 'Toggle theme' })}
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="4.5" fill="currentColor" />
+          <path d="M12 2v2" />
+          <path d="M12 20v2" />
+          <path d="m4.93 4.93 1.41 1.41" />
+          <path d="m17.66 17.66 1.41 1.41" />
+          <path d="M2 12h2" />
+          <path d="M20 12h2" />
+          <path d="m6.34 17.66-1.41 1.41" />
+          <path d="m19.07 4.93-1.41 1.41" />
+        </svg>
+      </button>
+
       <div className="nav-right">
         <div className="nav-links">
           <a

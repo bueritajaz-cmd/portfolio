@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&display=swap');
+
 .hero-main {
   width: 100%;
   min-height: 100vh;
@@ -97,24 +98,24 @@
 }
 
 .hero-title {
-  font-size: 3.2rem;
-  line-height: 1.1;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.12;
   font-weight: 700;
 }
 
 .title-ui {
   color: var(--rosa-accent);
-  text-shadow: 0 0 12px rgba(197, 141, 153, 0.45);
+  text-shadow: 0 1px 4px rgba(197, 141, 153, 0.2);
 }
 
 .title-white {
   color: var(--txt-color);
-  text-shadow: 0 0 10px rgba(247, 242, 234, 0.2);
+  text-shadow: 0 1px 3px rgba(247, 242, 234, 0.1);
 }
 
 .title-dev {
   color: var(--green-accent);
-  text-shadow: 0 0 12px rgba(122, 134, 95, 0.45);
+  text-shadow: 0 1px 4px rgba(122, 134, 95, 0.2);
 }
 
 .hero-subtitle {
@@ -124,17 +125,17 @@
   color: var(--txt-color);
   margin-top: 35px;
   margin-bottom: 36px;
-  filter: drop-shadow(0px 0px 6px rgba(197, 141, 153, 0.15));
+  filter: drop-shadow(0px 0px 4px rgba(197, 141, 153, 0.14));
 }
 
 .text-rosa {
   color: var(--rosa-accent);
-  filter: drop-shadow(0px 0px 6px rgba(197, 141, 153, 0.20));
+  filter: drop-shadow(0px 0px 3px rgba(197, 141, 153, 0.12));
 }
 
 .text-verde {
   color: var(--green-accent);
-  filter: drop-shadow(0px 0px 6px rgba(138, 154, 91, 0.20));
+  filter: drop-shadow(0px 0px 3px rgba(122, 134, 95, 0.12));
 }
 
 .hero-description {
@@ -155,7 +156,7 @@
   margin-top: 0;
   margin-bottom: 38px;
   width: 100%;
-  overflow: visible !important; 
+  overflow: visible !important;
   padding-top: 10px;
   padding-bottom: 10px;
 }
@@ -243,17 +244,17 @@
 .hero-image {
   width: 100%;
   max-width: 550px;
-  aspect-ratio: 4 / 3; 
-  height: auto;        
-  object-fit: cover;   
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
   border-radius: 36px;
 }
 
 .hero-image-card {
   width: 100%;
   max-width: 550px;
-  aspect-ratio: 4 / 3; 
-  height: auto;        
+  aspect-ratio: 4 / 3;
+  height: auto;
   background-color: #D9D9D9;
   border-radius: 36px;
   display: flex;
@@ -366,7 +367,7 @@
 .modal-close:after {
   content: '';
   position: absolute;
-  inset: -8px;  
+  inset: -8px;
 }
 
 .modal-close:hover {
@@ -428,7 +429,8 @@
   background-color: var(--btn-bg);
   color: var(--green-accent);
   border: none;
-  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.32), 0px 0px 1px 1px rgba(197, 141, 153, 0.55);  display: flex;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.32), 0px 0px 1px 1px rgba(197, 141, 153, 0.55);
+  display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
@@ -482,13 +484,167 @@ a.modal-value:hover {
 @media (max-width: 900px) {
   .hero-container {
     padding: 20px;
+    min-height: auto;
   }
-  
+
   .hero-grid {
     grid-template-columns: 1fr;
+    gap: 28px;
   }
-  
+
+  .hero-left {
+    height: auto;
+    max-width: 100%;
+    gap: 20px;
+  }
+
+  .tech-container {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
   .hero-image-card {
-    height: 50px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-width: 100%;
   }
+}
+
+@media (max-width: 480px) {
+  .hero-container {
+    padding: 16px;
+  }
+
+  .hero-subtitle {
+    font-size: 2.2rem;
+    margin-top: 16px;
+    margin-bottom: 20px;
+  }
+
+  .btn-projects,
+  .btn-contact {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+/* =========================================
+   Hero - Modo Claro
+   ========================================= */
+:root[data-theme="light"] .text-verde,
+:root.light-theme .text-verde {
+  color: #4F5D3A;
+  text-shadow: none;
+  filter: drop-shadow(0px 0px 2px rgba(79, 93, 58, 0.1));
+}
+
+:root[data-theme="light"] .hero-subtitle,
+:root.light-theme .hero-subtitle {
+  filter: drop-shadow(0px 0px 3px rgba(74, 31, 43, 0.1));
+}
+
+:root[data-theme="light"] .text-rosa,
+:root.light-theme .text-rosa {
+  filter: drop-shadow(0px 0px 2px rgba(107, 48, 64, 0.1));
+}
+
+:root[data-theme="light"] .title-ui,
+:root.light-theme .title-ui {
+  text-shadow: 0 1px 3px rgba(107, 48, 64, 0.14);
+}
+
+:root[data-theme="light"] .title-white,
+:root.light-theme .title-white {
+  text-shadow: 0 1px 2px rgba(74, 31, 43, 0.1);
+}
+
+:root[data-theme="light"] .title-dev,
+:root.light-theme .title-dev {
+  color: #4F5D3A;
+  text-shadow: 0 1px 3px rgba(79, 93, 58, 0.14);
+  filter: none;
+}
+
+:root[data-theme="light"] .tech-tag,
+:root.light-theme .tech-tag {
+  background-color: #4F5D3A;
+  color: #F7F2EA;
+  box-shadow: 0 0 8px rgba(79, 93, 58, 0.35);
+}
+
+:root[data-theme="light"] .tech-tag:hover,
+:root.light-theme .tech-tag:hover,
+:root[data-theme="light"] .tech-tag:active,
+:root.light-theme .tech-tag:active {
+  background-color: #7A865F;
+  color: #F7F2EA;
+  box-shadow: 0 0 12px rgba(122, 134, 95, 0.65);
+}
+
+:root[data-theme="light"] .modal-icon,
+:root.light-theme .modal-icon,
+:root[data-theme="light"] .modal-label,
+:root.light-theme .modal-label {
+  color: #4F5D3A;
+}
+
+:root[data-theme="light"] .modal-icon svg,
+:root.light-theme .modal-icon svg,
+:root[data-theme="light"] .modal-icon svg path,
+:root.light-theme .modal-icon svg path,
+:root[data-theme="light"] .modal-icon svg circle,
+:root.light-theme .modal-icon svg circle {
+  color: #4F5D3A !important;
+  stroke: #4F5D3A !important;
+}
+
+/* =========================================
+   Hero - Íconos de botones en Modo Claro
+   ========================================= */
+:root[data-theme="light"] .btn-projects .arrow,
+:root.light-theme .btn-projects .arrow,
+:root[data-theme="light"] .btn-projects svg,
+:root.light-theme .btn-projects svg {
+  color: #4F5D3A;
+  stroke: #4F5D3A;
+}
+
+:root[data-theme="light"] .btn-contact,
+:root.light-theme .btn-contact {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .btn-contact span,
+:root.light-theme .btn-contact span {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .btn-contact svg,
+:root.light-theme .btn-contact svg,
+:root[data-theme="light"] .btn-contact svg path,
+:root.light-theme .btn-contact svg path,
+:root[data-theme="light"] .btn-contact svg rect,
+:root.light-theme .btn-contact svg rect {
+  color: #4F5D3A !important;
+  stroke: #4F5D3A !important;
+}
+
+/* =========================================
+   Hero - Invertir fondos de botones en Modo Claro
+   ========================================= */
+:root[data-theme="light"] .hero-actions .btn-projects,
+:root.light-theme .hero-actions .btn-projects {
+  background-color: var(--btn-bg);
+}
+
+:root[data-theme="light"] .hero-actions .btn-contact,
+:root.light-theme .hero-actions .btn-contact {
+  background-color: var(--bg-color);
 }

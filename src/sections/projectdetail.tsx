@@ -1,7 +1,20 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import '../styles/projectdetail.css';
-import ecogreenPreview from '../assets/eg.svg';
+import ecogreenPreviewRaw from '../assets/egtittle2.svg?raw';
+
+function getCleanSvgDataUrl(rawSvg: string): string {
+  const cleaned = rawSvg
+    // Quita filtros de sombra/resplandor (<filter> y filter="url(...)")
+    .replace(/<filter[\s\S]*?<\/filter>/gi, '')
+    .replace(/\sfilter="[^"]*"/gi, '')
+    .replace(/filter\s*:\s*url\([^)]*\)\s*;?/gi, '')
+    // Quita el contorno/borde de los trazos (stroke)
+    .replace(/\sstroke="[^"]*"/gi, ' stroke="none"')
+    .replace(/stroke\s*:\s*[^;"]+;?/gi, 'stroke: none;');
+
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(cleaned)}`;
+}
 
 export interface TextSegment {
   text: string;
@@ -83,8 +96,18 @@ export const ProjectDetail: React.FC<ProjectDetailProps> = ({ project, onBack })
     matchedTranslation?.titleHighlight ??
     project.titleHighlight ??
     (hasEcoGreenSplit ? 'Green' : '');
-  const previewSrc = project.previewImage || ecogreenPreview;
 
+    const cleanEcogreenPreview = useMemo(
+    () => getCleanSvgDataUrl(ecogreenPreviewRaw),
+    []
+  );
+
+  const isEcogreen =
+    project.id.toLowerCase() === 'ecogreen' ||
+    !project.previewImage ||
+    project.previewImage.includes('eg.svg');
+
+  const previewSrc = isEcogreen ? cleanEcogreenPreview : project.previewImage;
   return (
     <section className="project-detail-page">
       <div className="project-detail-container">

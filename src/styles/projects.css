@@ -64,7 +64,8 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: calc(44.444% + 17.78px);
+  left: calc((100% - 64px) / 2.25 + 32px);
+  transform: translateX(-50%);
   width: 24px;
   display: flex;
   justify-content: center;
@@ -137,15 +138,45 @@
   display: block;
 }
 
+/* Restaurar imagen principal/collage a su tamaño completo */
+.project-box-left .project-gallery-img,
+.project-collage-grid .project-gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: none;
+}
+
+/* Achicar solo el ícono/logo de arriba a la derecha (.project-collage-top) */
+.project-collage-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-collage-top .project-gallery-img {
+  width: 178%;
+  height: 178%;
+  object-fit: contain;
+}
+
+/* Achicar y centrar a Verdi (.project-collage-bottom) */
+.project-collage-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-collage-bottom .project-gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .project-box-right {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   min-width: 0;
-  overflow: hidden;
-}
-
-.project-detail {
   max-width: 900px;
   width: 100%;
 }
@@ -384,4 +415,126 @@
     padding-left: 18px;
     opacity: 0.85;
   }
+}
+
+/* =========================================
+   Proyectos - Modo Claro
+   ========================================= */
+:root[data-theme="light"] .projects-title,
+:root.light-theme .projects-title {
+  color: #4A1F2B;
+  text-shadow: 0px 0px 4px rgba(74, 31, 43, 0.25);
+}
+
+:root[data-theme="light"] .projects-divider,
+:root.light-theme .projects-divider {
+  background-color: #4A1F2B;
+  opacity: 0.45;
+}
+
+:root[data-theme="light"] .project-name,
+:root.light-theme .project-name {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .project-type,
+:root.light-theme .project-type {
+  color: #6B3040;
+}
+
+:root[data-theme="light"] .desc-highlight,
+:root.light-theme .desc-highlight,
+:root[data-theme="light"] .project-role-dash,
+:root.light-theme .project-role-dash {
+  color: #4F5D3A;
+}
+
+:root[data-theme="light"] .project-tech-pill,
+:root.light-theme .project-tech-pill,
+:root[data-theme="light"] .project-tech-track .project-tech-pill,
+:root.light-theme .project-tech-track .project-tech-pill {
+  background-color: #6B3040;
+  color: #F7F2EA;
+  border-color: rgba(107, 48, 64, 0.5);
+  box-shadow: 0px 0px 3px 0px rgba(107, 48, 64, 0.5);
+}
+
+:root[data-theme="light"] .project-tech-pill:hover,
+:root.light-theme .project-tech-pill:hover,
+:root[data-theme="light"] .project-tech-pill:active,
+:root.light-theme .project-tech-pill:active,
+:root[data-theme="light"] .project-tech-track .project-tech-pill:hover,
+:root.light-theme .project-tech-track .project-tech-pill:hover {
+  background-color: rgba(107, 48, 64, 0.6);
+  box-shadow: 0px 0px 4px 0px rgba(107, 48, 64, 0.6);
+  color: #F7F2EA;
+}
+
+:root[data-theme="light"] .project-roles-title,
+:root.light-theme .project-roles-title {
+  color: #F7F2EA;
+}
+
+:root[data-theme="light"] .project-role-accent,
+:root.light-theme .project-role-accent {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .project-roles-list,
+:root.light-theme .project-roles-list,
+:root[data-theme="light"] .project-role-left,
+:root.light-theme .project-role-left,
+:root[data-theme="light"] .project-role-focus,
+:root.light-theme .project-role-focus {
+  color: #F7F2EA;
+}
+
+:root[data-theme="light"] .project-role-dash,
+:root.light-theme .project-role-dash {
+  color: #4F5D3A;
+}
+
+:root[data-theme="light"] .project-box,
+:root.light-theme .project-box {
+  box-shadow: 0px 0px 6px 0px rgba(74, 31, 43, 0.22);
+}
+
+:root[data-theme="light"] .project-single-line,
+:root.light-theme .project-single-line {
+  background-color: rgba(74, 31, 43, 0.35);
+}
+
+:root[data-theme="light"] .project-single-dot,
+:root.light-theme .project-single-dot {
+  background-color: #4A1F2B;
+  box-shadow: 0px 0px 6px rgba(74, 31, 43, 0.45);
+}
+
+:root[data-theme="light"] .project-github-btn,
+:root.light-theme .project-github-btn {
+  background-color: #C98F9F;
+  color: #4A1F2B;
+  border-color: rgba(107, 48, 64, 0.35);
+  box-shadow: 0px 0px 4px 0px rgba(107, 48, 64, 0.35);
+}
+
+:root[data-theme="light"] .project-github-btn:hover,
+:root.light-theme .project-github-btn:hover {
+  background-color: #C58D99;
+}
+
+:root[data-theme="light"] .project-view-btn,
+:root.light-theme .project-view-btn {
+  background-color: #C58D99;
+  color: #F7F2EA;
+  border-color: rgba(107, 48, 64, 0.35);
+  box-shadow: 0px 0px 4px 0px rgba(107, 48, 64, 0.35);
+}
+
+:root[data-theme="light"] .project-view-btn,
+:root.light-theme .project-view-btn {
+  background-color: #C58D99;
+  color: #F7F2EA;
+  border-color: rgba(107, 48, 64, 0.35);
+  box-shadow: 0px 0px 4px 0px rgba(107, 48, 64, 0.35);
 }

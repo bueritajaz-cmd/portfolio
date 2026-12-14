@@ -284,3 +284,52 @@
     display: none;
   }
 }
+
+/* =========================================
+   Áreas de trabajo - Modo Claro
+   ========================================= */
+:root[data-theme="light"] .services-title,
+:root.light-theme .services-title {
+  color: #4A1F2B;
+  text-shadow: 0px 0px 4px rgba(74, 31, 43, 0.25);
+}
+
+:root[data-theme="light"] .services-divider,
+:root.light-theme .services-divider {
+  background-color: #4A1F2B;
+  opacity: 0.45;
+}
+
+:root[data-theme="light"] .service-id,
+:root.light-theme .service-id,
+:root[data-theme="light"] .service-name,
+:root.light-theme .service-name {
+  color: #6B3040;
+  text-shadow: 0px 0px 4px rgba(107, 48, 64, 0.25);
+}
+
+:root[data-theme="light"] .service-description p,
+:root.light-theme .service-description p {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .service-preview-tags,
+:root.light-theme .service-preview-tags,
+:root[data-theme="light"] .sub-text,
+:root.light-theme .sub-text {
+  color: #4F5D3A;
+  text-shadow: 0px 0px 2px rgba(79, 93, 58, 0.35);
+}
+
+:root[data-theme="light"] .service-subitem,
+:root.light-theme .service-subitem {
+  border-bottom-color: rgba(79, 93, 58, 0.45);
+}
+
+:root[data-theme="light"] .service-bullet,
+:root.light-theme .service-bullet,
+:root[data-theme="light"] .service-line,
+:root.light-theme .service-line {
+  background-color: #4A1F2B;
+  box-shadow: 0px 0px 4px rgba(74, 31, 43, 0.45);
+}

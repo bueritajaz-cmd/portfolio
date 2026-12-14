@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import imgeg1 from '../assets/imgeg1.jpeg';
-import imgeg2 from '../assets/imgeg2.jpeg';
+import imgeg1 from '../assets/eg1.svg';
+import imgeg2 from '../assets/verdi.svg';
 import imgeg3 from '../assets/imgeg3.jpeg';
 import '../styles/projects.css';
 
@@ -336,7 +336,7 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
     <section id="projects" className="projects-container">
       <div className="projects-card">
         <h2 className="projects-title">
-          {t('projects.sectionTitle', { defaultValue: 'Projects & Creations' })}
+          {t('projects.sectionTitle', { defaultValue: 'Proyectos & Creaciones' })}
         </h2>
         <hr className="projects-divider" />
 

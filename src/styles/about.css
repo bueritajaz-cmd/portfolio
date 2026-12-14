@@ -214,15 +214,15 @@
 .stack-marquee-track {
   display: flex;
   align-items: stretch;
-  gap: 12px;
+  gap: 10px;
   width: max-content;
   will-change: transform;
 }
 
 .stack-card {
-  flex: 0 0 150px;
-  width: 150px;
-  height: 150px;
+  flex: 0 0 120px;
+  width: 120px;
+  height: 120px;
   aspect-ratio: auto;
   border-radius: 12px;
   border: 1px solid var(--rosa-accent);
@@ -236,7 +236,7 @@
   align-items: center;
   justify-content: center;
   gap: 2px;
-  padding: 6px 4px;
+  padding: 6px 6px;
   box-sizing: border-box;
   overflow: hidden;
 }
@@ -314,7 +314,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
 
 .stack-icon {
@@ -326,7 +326,7 @@
 
 .stack-name {
   color: var(--txt-color);
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 700;
   line-height: 1.1;
   text-align: center;
@@ -338,7 +338,7 @@
 
 .stack-category {
   color: rgba(201, 143, 159, 1);
-  font-size: 0.68rem;
+  font-size: 0.65rem;
   font-weight: 400;
   opacity: 0.8;
   line-height: 1.1;
@@ -362,4 +362,83 @@
   .about-nav-cards {
     grid-template-columns: 1fr;
   }
+}
+
+/* =========================================
+   Sobre mí - Modo Claro
+   ========================================= */
+:root[data-theme="light"] .about-card,
+:root.light-theme .about-card {
+  border-color: #4A1F2B;
+}
+
+:root[data-theme="light"] .profile-image-container,
+:root.light-theme .profile-image-container {
+  box-shadow: 0px 0px 4px 2px #4A1F2B;
+}
+
+:root[data-theme="light"] .about-name,
+:root.light-theme .about-name {
+  color: #6B3040;
+  filter: drop-shadow(0px 4px 4px rgba(107, 48, 64, 0.25));
+}
+
+:root[data-theme="light"] .stack-title,
+:root.light-theme .stack-title {
+  text-shadow: 0px 0px 2px rgba(74, 31, 43, 0.4);
+}
+
+:root[data-theme="light"] .stack-category,
+:root.light-theme .stack-category {
+  color: #6B3040;
+  opacity: 0.9;
+}
+
+:root[data-theme="light"] .stack-card,
+:root.light-theme .stack-card {
+  border-color: #4A1F2B;
+  box-shadow: 0px 0px 4px 0px rgba(74, 31, 43, 0.5);
+}
+
+:root[data-theme="light"] .stack-card:hover,
+:root.light-theme .stack-card:hover,
+:root[data-theme="light"] .stack-card:active,
+:root.light-theme .stack-card:active {
+  box-shadow: 0px 0px 8px 1px rgba(74, 31, 43, 0.7);
+}
+
+:root[data-theme="light"] .about-text-wrapper::before,
+:root.light-theme .about-text-wrapper::before,
+:root[data-theme="light"] .about-text-wrapper::after,
+:root.light-theme .about-text-wrapper::after {
+  border-color: #4F5D3A;
+  filter: drop-shadow(0px 1px 4px rgba(79, 93, 58, 0.35));
+}
+
+:root[data-theme="light"] .about-description,
+:root.light-theme .about-description,
+:root[data-theme="light"] .about-section p,
+:root.light-theme .about-section p {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .cv-dropdown-container .btn-contact,
+:root.light-theme .cv-dropdown-container .btn-contact {
+  background-color: #C98F9F;
+  color: #4A1F2B;
+  border: 1px solid rgba(74, 31, 43, 0.25);
+  box-shadow: 0px 4px 10px rgba(74, 31, 43, 0.25);
+}
+
+:root[data-theme="light"] .cv-dropdown-container .btn-contact span,
+:root.light-theme .cv-dropdown-container .btn-contact span {
+  color: #4A1F2B;
+}
+
+:root[data-theme="light"] .cv-dropdown-container .btn-contact svg,
+:root.light-theme .cv-dropdown-container .btn-contact svg,
+:root[data-theme="light"] .cv-dropdown-container .btn-contact svg path,
+:root.light-theme .cv-dropdown-container .btn-contact svg path {
+  color: #4A1F2B !important;
+  stroke: #4A1F2B !important;
 }

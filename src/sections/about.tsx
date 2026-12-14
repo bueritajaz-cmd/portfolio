@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Download } from 'lucide-react';
 import fotoPersonal from '../assets/fotopersonal.png';
+import htmlLightIcon from '../assets/htmliconing.svg';
 import '../styles/about.css';
 
 interface TechMeta {
@@ -69,6 +70,10 @@ const techList = Object.entries(iconModules).map(([path, src]) => {
     ...meta,
   };
 });
+
+const midIndex = Math.ceil(techList.length / 2);
+const FIRST_ROW_ITEMS = techList.slice(0, midIndex);
+const SECOND_ROW_ITEMS = techList.slice(midIndex);
 
 interface StackMarqueeRowProps<T> {
   items: T[];
@@ -151,24 +156,52 @@ function StackMarqueeRow<T>({
 
 export const TechStack = () => {
   const { t } = useTranslation();
+  const [isLightTheme, setIsLightTheme] = useState(() =>
+    document.documentElement.getAttribute('data-theme') === 'light' ||
+    document.documentElement.classList.contains('light-theme')
+  );
+
+  useEffect(() => {
+    const root = document.documentElement;
+    const updateTheme = () => {
+      setIsLightTheme(
+        root.getAttribute('data-theme') === 'light' ||
+          root.classList.contains('light-theme')
+      );
+    };
+
+    const observer = new MutationObserver(updateTheme);
+    observer.observe(root, {
+      attributes: true,
+      attributeFilter: ['data-theme', 'class'],
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   const midIndex = Math.ceil(techList.length / 2);
   const firstRowItems = techList.slice(0, midIndex);
   const secondRowItems = techList.slice(midIndex);
 
-  const renderTechCard = (tech: (typeof techList)[number], idx: number) => (
-    <div key={`${tech.key}-${idx}`} className="stack-card" title={tech.label}>
-      <div className="stack-icon-wrapper">
-        <img
-          src={tech.src}
-          alt={tech.label}
-          className="stack-icon"
-          style={{ transform: `scale(${tech.scale})` }}
-        />
+  const renderTechCard = (tech: (typeof techList)[number], idx: number) => {
+    const isHtml = tech.key.toLowerCase().replace(/[^a-z0-9]/g, '') === 'html';
+    const iconSrc = isLightTheme && isHtml ? htmlLightIcon : tech.src;
+
+    return (
+      <div key={`${tech.key}-${idx}`} className="stack-card" title={tech.label}>
+        <div className="stack-icon-wrapper">
+          <img
+            src={iconSrc}
+            alt={tech.label}
+            className="stack-icon"
+            style={{ transform: `scale(${tech.scale})` }}
+          />
+        </div>
+        <span className="stack-name">{tech.label}</span>
+        <span className="stack-category">{tech.category}</span>
       </div>
-      <span className="stack-name">{tech.label}</span>
-      <span className="stack-category">{tech.category}</span>
-    </div>
-  );
+    );
+  };
 
   return (
     <div className="tech-stack-section">
@@ -176,13 +209,13 @@ export const TechStack = () => {
 
       <div className="stack-rows-wrapper">
         <StackMarqueeRow
-          items={firstRowItems}
+          items={FIRST_ROW_ITEMS}
           direction="left"
           duration={30000}
           renderItem={(tech, idx) => renderTechCard(tech, idx)}
         />
         <StackMarqueeRow
-          items={secondRowItems}
+          items={SECOND_ROW_ITEMS}
           direction="right"
           duration={30000}
           renderItem={(tech, idx) => renderTechCard(tech, idx)}
@@ -237,7 +270,7 @@ export default function About() {
                     <>
                       <a
                         href="/CV IT vf (2).pdf"
-                        download="CV_Web_Dev_ES.pdf"
+                        download="CV_Jazmin_Buera_WebDev_ES.pdf"
                         className="dropdown-item"
                         role="menuitem"
                       >
@@ -245,7 +278,7 @@ export default function About() {
                       </a>
                       <a
                         href="/CV design vf.pdf"
-                        download="CV_UI_UX_ES.pdf"
+                        download="CV_Jazmin_Buera_UIUX_ES.pdf"
                         className="dropdown-item"
                         role="menuitem"
                       >
@@ -256,7 +289,7 @@ export default function About() {
                     <>
                       <a
                         href="/CV IT vf ing.pdf"
-                        download="CV_Web_Dev_EN.pdf"
+                        download="CV_Jazmin_Buera_WebDev_EN.pdf"
                         className="dropdown-item"
                         role="menuitem"
                       >
@@ -264,7 +297,7 @@ export default function About() {
                       </a>
                       <a
                         href="/CV design vf ing.pdf"
-                        download="CV_UI_UX_EN.pdf"
+                        download="CV_Jazmin_Buera_UIUX_EN.pdf"
                         className="dropdown-item"
                         role="menuitem"
                       >

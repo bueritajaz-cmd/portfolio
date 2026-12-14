@@ -91,7 +91,7 @@
     ]
   },
   "projects": {
-    "sectionTitle": "Projects & Creations",
+    "sectionTitle": "Proyectos & Creaciones",
     "viewProject": "Ver proyecto",
     "githubAriaLabel": "Ver código de {{title}} en GitHub",
     "rolePrefix": "Mi ",
